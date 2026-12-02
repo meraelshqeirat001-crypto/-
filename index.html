@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#315b43"><meta name="description" content="هديتي - هدايا مميزة لكل لحظة مهمة">
+<link rel="manifest" href="./manifest.json"><link rel="icon" href="./icons/icon.svg">
+<link rel="stylesheet" href="./styles.css"><title>هديتي | Hadiyati</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brandmark">🎁</span><span><b>هديتي</b><small>كل لحظة تستحق هدية</small></span></a>
+<nav id="topnav"><a href="#products">تسوق الهدايا</a><a href="#how">كيف نعمل؟</a><a href="#about">عن هديتي</a></nav>
+<div class="head-actions"><button class="iconbtn" id="cartOpen" aria-label="السلة">🛒 <span id="cartCount">0</span></button><button class="menuBtn" id="menuBtn">☰</button></div>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy"><span class="eyebrow">هدايا مختارة بعناية</span><h1>خلّي هديتك<br><em>تحكي عنك</em></h1><p>اختاري هدية مميزة، أضيفي لمستك الخاصة، وابعثي لحظة فرح لشخص بتحبيه.</p><a class="primary" href="#products">اكتشفي الهدايا <span>←</span></a><div class="hero-note">✨ تخصيص الاسم والعبارة · تغليف أنيق · توصيل</div></div>
+<div class="hero-art"><div class="circle"></div><div class="gift gift1">🎁</div><div class="gift gift2">💐</div><div class="gift gift3">☕</div><div class="art-tag">هدية من القلب<br><b>بتضل بالذاكرة</b></div></div>
+</section>
+<section class="trust"><div>🚚 <b>توصيل مرتب</b><small>حسب المنطقة</small></div><div>✍️ <b>لمستك الخاصة</b><small>اسم أو رسالة</small></div><div>🎀 <b>تغليف جميل</b><small>جاهز للإهداء</small></div><div>💚 <b>اختيارات مميزة</b><small>لكل المناسبات</small></div></section>
+<section class="section" id="products"><div class="section-head"><div><span class="eyebrow">اختاري المناسبة</span><h2>هدية بتشبه اللحظة</h2></div><p>من التخرج إلى أبسط لحظات الامتنان</p></div>
+<div class="filters" id="filters"><button class="filter active" data-cat="الكل">كل الهدايا</button><button class="filter" data-cat="تخرج">🎓 التخرج</button><button class="filter" data-cat="صناديق">🎁 صناديق هدايا</button><button class="filter" data-cat="مخصصة">✍️ هدايا مخصصة</button><button class="filter" data-cat="بطاقات">💌 بطاقات</button></div>
+<div class="toolbar"><label>ابحثي عن هدية <input id="search" placeholder="مثلاً: كوب، تخرج..."></label><select id="sort"><option value="default">ترتيب مقترح</option><option value="low">السعر: الأقل أولاً</option><option value="high">السعر: الأعلى أولاً</option></select></div>
+<div class="products" id="productsGrid"></div>
+</section>
+<section class="banner"><div><span class="eyebrow">هدية بلمستك</span><h2>الاسم، اللون، والكلمات…<br>اختاري التفاصيل اللي بتحبيها</h2><p>بعض الهدايا بتصير أجمل لما تحمل اسم صاحبها.</p></div><div class="banner-icon">💝</div></section>
+<section class="section steps" id="how"><div class="section-head"><div><span class="eyebrow">بكل سهولة</span><h2>كيف تطلبي من هديتي؟</h2></div></div><div class="stepgrid"><article><span>01</span><h3>اختاري هديتك</h3><p>تصفحي المنتجات حسب المناسبة أو النوع.</p></article><article><span>02</span><h3>أضيفي لمستك</h3><p>اكتبي الاسم أو العبارة وحددي اللون إن توفر.</p></article><article><span>03</span><h3>أكملي الطلب</h3><p>أدخلي بيانات التواصل والعنوان وطريقة التوصيل.</p></article><article><span>04</span><h3>نجهزها بمحبة</h3><p>نراجع التفاصيل ونجهز الهدية للتسليم.</p></article></div></section>
+<section class="about" id="about"><div class="about-logo">🎁</div><div><span class="eyebrow">قصتنا</span><h2>كل هدية… إلها حكاية</h2><p>هديتي سوق رقمي للهدايا الجاهزة والمخصصة، يجمع لك أفكاراً جميلة للمناسبات، مع خيارات لإضافة الاسم والرسالة وتغليف الهدية بطريقة تليق بمن تحبين.</p></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brandmark">🎁</span><b>هديتي</b></a><span>صُنعت بمحبة لتصنع لحظات أجمل © 2026</span><a href="#products">ابدئي التسوق ↑</a></footer>
+<div class="overlay" id="overlay"></div><aside class="drawer" id="cartDrawer"><div class="drawerhead"><h2>سلة مشترياتك</h2><button class="close" id="cartClose">×</button></div><div id="cartItems"></div><div class="cartbottom"><div class="total"><span>المجموع</span><b id="cartTotal">0 د.أ</b></div><button class="primary full" id="checkoutOpen">إتمام الطلب</button></div></aside>
+<div class="modal" id="productModal"><button class="close modalclose" data-close>×</button><div id="productModalContent"></div></div>
+<div class="modal checkout" id="checkoutModal"><button class="close modalclose" data-close>×</button><h2>إتمام الطلب</h2><p class="muted">أدخلي معلوماتك لتجهيز الطلب.</p><form id="checkoutForm"><label>الاسم الكامل<input name="name" required></label><label>رقم الهاتف<input name="phone" type="tel" required placeholder="07xxxxxxxx"></label><label>العنوان بالتفصيل<textarea name="address" required rows="2"></textarea></label><label>طريقة الدفع<select name="payment"><option>الدفع عند الاستلام</option><option>تحويل / محفظة إلكترونية (يتم التأكيد لاحقاً)</option></select></label><label>ملاحظات الطلب<textarea name="notes" rows="2" placeholder="موعد مناسب أو تفاصيل إضافية"></textarea></label><div class="total"><span>إجمالي الطلب</span><b id="checkoutTotal">0 د.أ</b></div><button class="primary full" type="submit">تأكيد الطلب التجريبي</button><small class="muted">نسخة أولية: الطلب يُحفظ على هذا الجهاز فقط، ولا يوجد دفع إلكتروني فعلي.</small></form></div>
+<div class="toast" id="toast"></div>
+<script src="./app.js"></script>
+</body></html>

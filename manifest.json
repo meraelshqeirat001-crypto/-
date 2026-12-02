@@ -1,0 +1,21 @@
+{
+  "name": "هديتي | Hadiyati",
+  "short_name": "هديتي",
+  "description": "هدايا مميزة لكل لحظة مهمة",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffdf9",
+  "theme_color": "#315b43",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
